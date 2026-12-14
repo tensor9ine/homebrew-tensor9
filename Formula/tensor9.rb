@@ -8,29 +8,29 @@
 class Tensor9 < Formula
   desc "Deploy anywhere with Tensor9 - multi-cloud deployment platform"
   homepage "https://tensor9.com"
-  version "2026_11_07_01_17_972861d5"
+  version "2026_12_14_18_44_0cdb1c78"
   license :cannot_represent
 
   # Multi-architecture support - bundled JRE tar.gz archives
   on_macos do
     on_arm do
-      url "https://t9-artifacts-prod-1.s3.us-west-2.amazonaws.com/tensor9_mac_arm64-2026_11_07_01_17_972861d5.tar.gz"
-      sha256 "972861d52620c77b1a9ca3c7680a0e1eb6b0f0814f32f547c088a265d304c941"
+      url "https://t9-artifacts-prod-1.s3.us-west-2.amazonaws.com/tensor9_mac_arm64-2026_12_14_18_44_0cdb1c78.tar.gz"
+      sha256 "0cdb1c788adf347e4fef26070425bb6fbf2bebcc37ed150beb0f439f7e2a98b9"
     end
     on_intel do
-      url "https://t9-artifacts-prod-1.s3.us-west-2.amazonaws.com/tensor9_mac_amd64-2026_11_07_01_18_01127267.tar.gz"
-      sha256 "011272670804346962dff4274847ac177036c2744ce1b13e18200c8d550375ab"
+      url "https://t9-artifacts-prod-1.s3.us-west-2.amazonaws.com/tensor9_mac_amd64-2026_12_14_18_44_aaef12b6.tar.gz"
+      sha256 "aaef12b6c8f104aeaf27666be9e336fc48e31e130f3ecfa5a0668c9e85f4c5e0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://t9-artifacts-prod-1.s3.us-west-2.amazonaws.com/tensor9_linux_arm64-2026_11_07_01_19_967e272c.tar.gz"
-      sha256 "967e272cf2997011b88a8a45f9be640629150e1f7b8c18e76b8f5ac6db24f7b6"
+      url "https://t9-artifacts-prod-1.s3.us-west-2.amazonaws.com/tensor9_linux_arm64-2026_12_14_18_44_2c3221fa.tar.gz"
+      sha256 "2c3221faa8d6a06b3df3cfbfe23f4322b95e9fa11c59b026ade6785a548dc514"
     end
     on_intel do
-      url "https://t9-artifacts-prod-1.s3.us-west-2.amazonaws.com/tensor9_linux_amd64-2026_11_07_01_19_51746b5c.tar.gz"
-      sha256 "51746b5c71722405ba455383b3c05fd1c061f22a10687558a2763672ccbedc75"
+      url "https://t9-artifacts-prod-1.s3.us-west-2.amazonaws.com/tensor9_linux_amd64-2026_12_14_18_44_22fc86f7.tar.gz"
+      sha256 "22fc86f7f4673ed61f937aaeed2fdcb741be42a11b4bb94d83d64c278b992e37"
     end
   end
 
